@@ -1,0 +1,44 @@
+State,Best_Model,RMSE
+Alabama,XGBoost,12586327.59
+Arizona,ARIMA,16365848.38
+Arkansas,XGBoost,4331409.06
+California,XGBoost,56181343.9
+Colorado,ARIMA,11820965.89
+Connecticut,XGBoost,4922312.93
+Florida,ARIMA,40314113.69
+Georgia,XGBoost,17984414.75
+Illinois,XGBoost,15270289.17
+Indiana,XGBoost,10165357.65
+Iowa,ARIMA,7272814.25
+Kansas,XGBoost,4090180.37
+Kentucky,XGBoost,8890447.18
+Louisiana,XGBoost,10774913.88
+Maine,ARIMA,2602298.27
+Maryland,ARIMA,7986467.96
+Massachusetts,LSTM,9021907.28
+Michigan,XGBoost,12878198.11
+Minnesota,LSTM,9626254.47
+Mississippi,XGBoost,6570816.85
+Missouri,ARIMA,11073468.44
+Nebraska,XGBoost,3128649.91
+Nevada,XGBoost,5356832.28
+New Hampshire,LSTM,3032602.45
+New Mexico,ARIMA,5293347.47
+New York,LSTM,20895546.46
+North Carolina,ARIMA,20180585.18
+Ohio,XGBoost,14428441.65
+Oklahoma,LSTM,8005848.1
+Oregon,XGBoost,7246681.46
+Pennsylvania,ARIMA,15619505.16
+Rhode Island,ARIMA,1217133.15
+South Carolina,XGBoost,11016167.62
+South Dakota,ARIMA,1895170.2
+Tennessee,XGBoost,9556430.27
+Texas,XGBoost,45645851.25
+Utah,ARIMA,6156610.25
+Vermont,LSTM,666521.87
+Virginia,ARIMA,15486905.66
+Washington,XGBoost,8838561.09
+West Virginia,XGBoost,3969261.41
+Wisconsin,XGBoost,8354415.53
+Wyoming,ARIMA,1418824.73
